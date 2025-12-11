@@ -1,0 +1,100 @@
+body {
+    background-color: #0c1221;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.kok {
+    border: 2px solid #00eaff;
+    border-radius: 10px;
+    padding: 20px;
+}
+.fdfd, .fdfd2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.fdfd2 {
+    margin-top: 20px;
+}
+.fdfdd {
+    text-align: center;
+    margin-bottom: 15px;
+}
+.btnp {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+.btns {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6c757d;
+    color: white;
+    cursor: pointer;
+}
+.btnsu {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #198754;
+    color: white;
+    cursor: pointer;
+}
+.btnd {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #dc3545;
+    color: white;
+    cursor: pointer;
+}
+.bor {
+    border-color: #00eaff;
+    margin: 15px 0;
+}
+.mm, .mm2 {
+    margin-bottom: 10px;
+}
+input.form-control {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #00eaff;
+    background-color: #0b1a2b;
+    color: white;
+}
+.btni {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #00caff;
+    color: white;
+    cursor: pointer;
+}
+.brdr {
+    border: 2px solid #00eaff;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+.brdr img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
